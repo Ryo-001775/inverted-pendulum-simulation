@@ -18,14 +18,28 @@ It compares two cases:
 - Plots angle over time
 - Shows animation of the pendulum motion
 
+## Physical Model
 
-
-
-Physical model
 The simplified inverted pendulum equation is:
 
-```math
+$$
 \ddot{\theta} = \frac{g}{L}\sin(\theta) + u
+$$
+
+where:
+
+- $\theta$ is the angle from the upright position
+- $g$ is gravitational acceleration
+- $L$ is the pendulum length
+- $u$ is the control input
+
+For PD control, the control input is:
+
+$$
+u = -K_p\theta - K_d\dot{\theta}
+$$
+
+
 
 Result
 
