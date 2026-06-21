@@ -20,14 +20,14 @@ It compares two cases:
 
 
 
-## Physics Model
 
+Physical model
 The simplified inverted pendulum equation is:
 
 ```math
 \ddot{\theta} = \frac{g}{L}\sin(\theta) + u
 
-Resuit
+Result
 
 Without control, the pendulum falls away from the upright position.
 
